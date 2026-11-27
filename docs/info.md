@@ -8,12 +8,17 @@ You can also include images in this folder and reference them in the markdown. E
 -->
 
 ## How it works
+bcd a 7 segmentos
 
-Explain how your project works
 
 ## How to test
 
-Explain how to use your project
+bcd a 7 segmentos, this proyect, this proyect is a design of a 4-bit binary
+number with 4 inputs in the i1-i4 pins of 8 outputs in the o1-o7.
+How to test
+A truth table is used to confirm the outputs of 0-9.
+External hardware
+It can be used with a speaker
 
 ## External hardware
 
